@@ -1,0 +1,75 @@
+{
+    "header": {
+        "headingtitle": "Learn more about our cake options",
+        "headingdescription": "We specialize in moist, fluffy cakes, decadent pastries, and custom orders for birthdays and anniversaries."
+    },
+    "sidebar": [
+        {
+            "id": "1",
+            "title": "Chocolate Cake"
+        },
+        {
+            "id": "2",
+            "title": "Strawberry Cake"
+        },
+        {
+            "id": "3",
+            "title": "Banana Cake"
+        },
+        {
+            "id": "4",
+            "title": "Almond Cake"
+        },
+        {
+            "id": "5",
+            "title": "Vanila Cake"
+        }
+    ],
+    "cakeData": [
+        {
+            "id": "1",
+            "title": "Chocolate Truffle Cake",
+            "desc": "A rich and moist chocolate cake",
+            "price": "₹750",
+            "weight": "1 kg",
+            "flavor": "Chocolate",
+            "cakestock": "12"
+        },
+        {
+            "id": "2",
+            "title": "Strawberry Truffle Cake",
+            "desc": "A rich and moist Strawberry cake",
+            "price": "₹850",
+            "weight": "2 kg",
+            "flavor": "Strawberry",
+            "cakestock": "30"
+        },
+        {
+            "id": "3",
+            "title": "Banana Truffle Cake",
+            "desc": "A rich and moist Banana cake",
+            "price": "₹750",
+            "weight": "1 kg",
+            "flavor": "Banana",
+            "cakestock": "20"
+        },
+        {
+            "id": "4",
+            "title": "Almond Truffle Cake",
+            "desc": "A rich and moist Almond cake",
+            "price": "₹750",
+            "weight": "1 kg",
+            "flavor": "Almond",
+            "cakestock": "12"
+        },
+        {
+            "id": "5",
+            "title": "Vanila Cake",
+            "desc": "A rich and moist vanila cake",
+            "price": "₹750",
+            "weight": "1 kg",
+            "flavor": "Vanila",
+            "cakestock": "15"
+        }
+    ]
+}

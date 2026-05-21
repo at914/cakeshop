@@ -1,0 +1,144 @@
+.cp-hero {
+  display: flex;
+  flex-direction: column-reverse;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+  }
+
+  &__content-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    background-color: #f6f7fa;
+    flex: 1;
+  }
+
+  &__content {
+    max-width: calc(1440px / 2);
+    width: 100%;
+    height: 100%;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.25rem;
+
+    @media (min-width: 768px) {
+      padding: 2.25rem;
+    }
+
+    @media (min-width: 992px) {
+      padding: 3rem;
+    }
+  }
+
+  &__center-logo {
+    width: 75%;
+  }
+
+  &__center-nci-wrap {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__title {
+    font-family: 'utopia-std', serif;
+    font-size: 3.25rem;
+    font-weight: 700;
+    color: #00205b;
+  }
+
+  &__image-wrap {
+    flex: 1;
+  }
+
+  &__image {
+    max-height: 540px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__buttons {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+    }
+  }
+
+  // VAriants
+
+  &--default {
+    .cp-hero {
+      &__center-logo,
+      &__center-nci-wrap,
+      &__department,
+      &__subheading {
+        display: none;
+      }
+    }
+  }
+
+  &--oncology {
+    .cp-hero {
+      &__content-wrap {
+        background-color: #00205b;
+      }
+
+      &__department {
+        text-transform: uppercase;
+      }
+
+      &__title {
+        font-size: 3.5rem;
+      }
+
+      &__subheading {
+        font-size: 2rem;
+      }
+
+      &__department,
+      &__title,
+      &__subheading {
+        color: #ffffff;
+      }
+
+      &__center-logo,
+      &__center-nci-wrap,
+      &__description {
+        display: none;
+      }
+    }
+  }
+
+  &--center-logo {
+    .cp-hero {
+      &__department,
+      &__center-nci-wrap,
+      &__subheading {
+        display: none;
+      }
+    }
+  }
+
+  &--center-nci-logo {
+    .cp-hero {
+      &__content {
+        gap: 2.5rem;
+      }
+
+      &__department,
+      &__title,
+      &__description,
+      &__subheading {
+        display: none;
+      }
+    }
+  }
+}
